@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+mlruns/
+mlflow.db
+mlflow.db-*
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rows": 2000,
+    "columns": 21,
+    "missing_values": 0,
+    "class_counts": {
+      "0": 500,
+      "1": 500,
+      "2": 500,
+      "3": 500
+    },
+    "features": [
+      "battery_power",
+      "blue",
+      "clock_speed",
+      "dual_sim",
+      "fc",
+      "four_g",
+      "int_memory",
+      "m_dep",
+      "mobile_wt",
+      "n_cores",
+      "pc",
+      "px_height",
+      "px_width",
+      "ram",
+      "sc_h",
+      "sc_w",
+      "talk_time",
+      "three_g",
+      "touch_screen",
+      "wifi"
+    ]
+  },
+  "best_model": "Logistic Regression",
+  "best_params": {
+    "logisticregression__C": 10
+  },
+  "cv_score": 0.963125,
+  "val_accuracy": 0.975,
+  "val_macro_f1": 0.9750347085479645,
+  "classification_report": {
+    "0": {
+      "precision": 0.98989898989899,
+      "recall": 0.98,
+      "f1-score": 0.9849246231155779,
+      "support": 100.0
+    },
+    "1": {
+      "precision": 0.9795918367346939,
+      "recall": 0.96,
+      "f1-score": 0.9696969696969697,
+      "support": 100.0
+    },
+    "2": {
+      "precision": 0.9514563106796117,
+      "recall": 0.98,
+      "f1-score": 0.9655172413793104,
+      "support": 100.0
+    },
+    "3": {
+      "precision": 0.98,
+      "recall": 0.98,
+      "f1-score": 0.98,
+      "support": 100.0
+    },
+    "accuracy": 0.975,
+    "macro avg": {
+      "precision": 0.9752367843283238,
+      "recall": 0.975,
+      "f1-score": 0.9750347085479645,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 0.9752367843283238,
+      "recall": 0.975,
+      "f1-score": 0.9750347085479645,
+      "support": 400.0
+    }
+  },
+  "all_models": [
+    {
+      "model": "Logistic Regression",
+      "cv_mean": 0.9481250000000001,
+      "cv_std": 0.009802741963348837,
+      "val_accuracy": 0.965
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_mean": 0.8881249999999999,
+      "cv_std": 0.01910088348742016,
+      "val_accuracy": 0.9125
+    },
+    {
+      "model": "SVM (RBF)",
+      "cv_mean": 0.8575000000000002,
+      "cv_std": 0.010000000000000014,
+      "val_accuracy": 0.895
+    },
+    {
+      "model": "Random Forest",
+      "cv_mean": 0.8712500000000001,
+      "cv_std": 0.03127499000799202,
+      "val_accuracy": 0.88
+    },
+    {
+      "model": "KNN",
+      "cv_mean": 0.5243749999999999,
+      "cv_std": 0.015486889616704858,
+      "val_accuracy": 0.5175
+    }
+  ],
+  "note": "Final model is refit on all of train.csv; metrics come from the held-out validation split."
+}

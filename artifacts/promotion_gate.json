@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "status": "PROMOTED",
+  "candidate_model": "Logistic Regression",
+  "val_accuracy": 0.975,
+  "val_macro_f1": 0.975035,
+  "cv_score": 0.963125,
+  "checks": [
+    {
+      "name": "min_val_accuracy",
+      "passed": true,
+      "actual": 0.975,
+      "threshold": 0.9
+    },
+    {
+      "name": "min_val_macro_f1",
+      "passed": true,
+      "actual": 0.975035,
+      "threshold": 0.9
+    },
+    {
+      "name": "min_class_0_f1",
+      "passed": true,
+      "actual": 0.984925,
+      "threshold": 0.85
+    },
+    {
+      "name": "min_class_1_f1",
+      "passed": true,
+      "actual": 0.969697,
+      "threshold": 0.85
+    },
+    {
+      "name": "min_class_2_f1",
+      "passed": true,
+      "actual": 0.965517,
+      "threshold": 0.85
+    },
+    {
+      "name": "min_class_3_f1",
+      "passed": true,
+      "actual": 0.98,
+      "threshold": 0.85
+    }
+  ],
+  "evaluated_at": "2026-12-07T18:49:22.147184+00:00"
+}

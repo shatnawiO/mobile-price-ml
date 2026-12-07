@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mobile-price
+  labels:
+    app.kubernetes.io/name: mobile-price-classifier
+    app.kubernetes.io/part-of: ai381-mlops

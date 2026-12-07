@@ -1,0 +1,17 @@
+[project]
+name = "mobile-price-ml"
+version = "1.0.0"
+description = "Production-grade ML service for mobile phone price tier classification"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]

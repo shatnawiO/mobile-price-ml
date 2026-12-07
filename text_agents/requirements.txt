@@ -1,0 +1,4 @@
+langgraph>=0.2
+transformers>=4.56
+torch>=2.1
+ddgs
