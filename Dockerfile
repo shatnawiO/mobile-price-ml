@@ -13,8 +13,9 @@ RUN python -m venv /opt/venv
 ENV PATH="/opt/venv/bin:$PATH"
 
 COPY requirements-serve.txt .
-RUN pip install --upgrade pip && \
-    pip install -r requirements-serve.txt
+RUN pip install --upgrade pip "setuptools>=82.0.1" "wheel>=0.46.3" && \
+    pip install -r requirements-serve.txt && \
+    pip uninstall -y pip setuptools wheel
 
 
 FROM python:3.11-slim AS runtime
@@ -27,7 +28,14 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-RUN groupadd -r -g 10001 appuser && \
+# Patch OS security updates and strip unused build tooling from base Python image
+RUN apt-get update && \
+    apt-get upgrade -y --no-install-recommends && \
+    rm -rf /var/lib/apt/lists/* && \
+    rm -rf /usr/local/lib/python3.11/site-packages/pip* \
+           /usr/local/lib/python3.11/site-packages/setuptools* \
+           /usr/local/lib/python3.11/site-packages/wheel* && \
+    groupadd -r -g 10001 appuser && \
     useradd -r -u 10001 -g appuser -d /app -s /sbin/nologin appuser
 
 COPY --from=builder /opt/venv /opt/venv
